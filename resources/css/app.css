@@ -1,3 +1,4 @@
+
 @import 'tailwindcss';
 
 @import 'tw-animate-css';
@@ -107,7 +108,7 @@
     --primary: oklch(0.985 0 0);
     --primary-foreground: oklch(0.205 0 0);
     --secondary: oklch(0.269 0 0);
-    --secondary-foreground: oklch(0.985 0 0);
+    --secondary-foreground: oklch(0.985 0.985 0);
     --muted: oklch(0.269 0 0);
     --muted-foreground: oklch(0.708 0 0);
     --accent: oklch(0.269 0 0);
@@ -140,4 +141,23 @@
     body {
         @apply bg-background text-foreground;
     }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+button,
+a {
+    transition: all 0.2s ease;
+}
+
+::selection {
+    background: #d5b58b;
+    color: #343d32;
 }

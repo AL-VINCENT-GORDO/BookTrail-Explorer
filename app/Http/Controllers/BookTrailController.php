@@ -16,9 +16,9 @@ class BookTrailController extends Controller
         );
 
         $modern = $library->search(
-            'first_publish_year:[2000 TO 2026]',
-            1,
-            6
+          'modern literature',
+           1,
+           6
         );
 
         $scienceFiction = $library->search(
