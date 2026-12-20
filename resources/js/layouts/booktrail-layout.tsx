@@ -1,5 +1,6 @@
 import { Link } from '@inertiajs/react';
 import type { ReactNode } from 'react';
+import FlashMessage from '@/components/flash-message';
 
 export default function BookTrailLayout({
     children,
@@ -36,7 +37,7 @@ export default function BookTrailLayout({
                     </div>
                 </nav>
             </header>
-
+            <FlashMessage />
             <main className="mx-auto max-w-7xl px-5 py-10">
                 {children}
             </main>
